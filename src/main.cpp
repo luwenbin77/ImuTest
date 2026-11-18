@@ -734,12 +734,18 @@ int main(int argc, char** argv) {
         if (std::strcmp(argv[i], "--sim") == 0) auto_sim = true;
 
     if (!glfwInit()) return 1;
+    // 板卡 GL 驱动可能仅支持 OpenGL 3.1（如 RK3588 Panfrost Mali-G610），
+    // 不强制 Core Profile / Forward-Compat，优先 3.1，失败则不设版本要求重试
     glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 2);
-    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
-    glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT, GL_TRUE);
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 1);
     GLFWwindow* window = glfwCreateWindow(1440, 900, "IMU Test Tool (Hipnuc HI91/HI92)", nullptr, nullptr);
-    if (!window) { glfwTerminate(); return 1; }
+    if (!window) {
+        glfwDefaultWindowHints();
+        glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
+        GLFWwindow* retry = glfwCreateWindow(1440, 900, "IMU Test Tool (Hipnuc HI91/HI92)", nullptr, nullptr);
+        if (!retry) { glfwTerminate(); return 1; }
+        window = retry;
+    }
     glfwMakeContextCurrent(window);
     glfwSwapInterval(1);
 

@@ -1,4 +1,4 @@
-# Install script for directory: /home/ancn/Codes/IMUtest
+# Install script for directory: /root/Documents/IMUtest
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/ancn/Codes/IMUtest/build-dbg/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/root/Documents/IMUtest/build-dbg/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

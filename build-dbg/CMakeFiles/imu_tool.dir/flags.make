@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/ancn/Codes/IMUtest/src -I/home/ancn/Codes/IMUtest/third_party/imgui -I/home/ancn/Codes/IMUtest/third_party/imgui/backends -I/home/ancn/Codes/IMUtest/third_party/implot
+CXX_INCLUDES = -I/root/Documents/IMUtest/src -I/root/Documents/IMUtest/third_party/imgui -I/root/Documents/IMUtest/third_party/imgui/backends -I/root/Documents/IMUtest/third_party/implot
 
 CXX_FLAGS = -g -Wall -Wextra -std=gnu++17
 

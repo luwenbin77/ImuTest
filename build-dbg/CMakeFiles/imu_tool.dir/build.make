@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ancn/Codes/IMUtest
+CMAKE_SOURCE_DIR = /root/Documents/IMUtest
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ancn/Codes/IMUtest/build-dbg
+CMAKE_BINARY_DIR = /root/Documents/IMUtest/build-dbg
 
 # Include any dependencies generated for this target.
 include CMakeFiles/imu_tool.dir/depend.make
@@ -72,156 +72,156 @@ include CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/src/main.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/src/main.cpp.o: ../src/main.cpp
 CMakeFiles/imu_tool.dir/src/main.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/imu_tool.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/src/main.cpp.o -MF CMakeFiles/imu_tool.dir/src/main.cpp.o.d -o CMakeFiles/imu_tool.dir/src/main.cpp.o -c /home/ancn/Codes/IMUtest/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/imu_tool.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/src/main.cpp.o -MF CMakeFiles/imu_tool.dir/src/main.cpp.o.d -o CMakeFiles/imu_tool.dir/src/main.cpp.o -c /root/Documents/IMUtest/src/main.cpp
 
 CMakeFiles/imu_tool.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/src/main.cpp > CMakeFiles/imu_tool.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/src/main.cpp > CMakeFiles/imu_tool.dir/src/main.cpp.i
 
 CMakeFiles/imu_tool.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/src/main.cpp -o CMakeFiles/imu_tool.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/src/main.cpp -o CMakeFiles/imu_tool.dir/src/main.cpp.s
 
 CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o: ../src/imu_protocol.cpp
 CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o -MF CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o.d -o CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o -c /home/ancn/Codes/IMUtest/src/imu_protocol.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o -MF CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o.d -o CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.o -c /root/Documents/IMUtest/src/imu_protocol.cpp
 
 CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/src/imu_protocol.cpp > CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/src/imu_protocol.cpp > CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.i
 
 CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/src/imu_protocol.cpp -o CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/src/imu_protocol.cpp -o CMakeFiles/imu_tool.dir/src/imu_protocol.cpp.s
 
 CMakeFiles/imu_tool.dir/src/serial_port.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/src/serial_port.cpp.o: ../src/serial_port.cpp
 CMakeFiles/imu_tool.dir/src/serial_port.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/imu_tool.dir/src/serial_port.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/src/serial_port.cpp.o -MF CMakeFiles/imu_tool.dir/src/serial_port.cpp.o.d -o CMakeFiles/imu_tool.dir/src/serial_port.cpp.o -c /home/ancn/Codes/IMUtest/src/serial_port.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/imu_tool.dir/src/serial_port.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/src/serial_port.cpp.o -MF CMakeFiles/imu_tool.dir/src/serial_port.cpp.o.d -o CMakeFiles/imu_tool.dir/src/serial_port.cpp.o -c /root/Documents/IMUtest/src/serial_port.cpp
 
 CMakeFiles/imu_tool.dir/src/serial_port.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/src/serial_port.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/src/serial_port.cpp > CMakeFiles/imu_tool.dir/src/serial_port.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/src/serial_port.cpp > CMakeFiles/imu_tool.dir/src/serial_port.cpp.i
 
 CMakeFiles/imu_tool.dir/src/serial_port.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/src/serial_port.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/src/serial_port.cpp -o CMakeFiles/imu_tool.dir/src/serial_port.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/src/serial_port.cpp -o CMakeFiles/imu_tool.dir/src/serial_port.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o: ../third_party/imgui/imgui.cpp
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o -c /home/ancn/Codes/IMUtest/third_party/imgui/imgui.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.o -c /root/Documents/IMUtest/third_party/imgui/imgui.cpp
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/imgui/imgui.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/imgui/imgui.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/imgui/imgui.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/imgui/imgui.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o: ../third_party/imgui/imgui_draw.cpp
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o -c /home/ancn/Codes/IMUtest/third_party/imgui/imgui_draw.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.o -c /root/Documents/IMUtest/third_party/imgui/imgui_draw.cpp
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/imgui/imgui_draw.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/imgui/imgui_draw.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/imgui/imgui_draw.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/imgui/imgui_draw.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_draw.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o: ../third_party/imgui/imgui_tables.cpp
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o -c /home/ancn/Codes/IMUtest/third_party/imgui/imgui_tables.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.o -c /root/Documents/IMUtest/third_party/imgui/imgui_tables.cpp
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/imgui/imgui_tables.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/imgui/imgui_tables.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/imgui/imgui_tables.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/imgui/imgui_tables.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_tables.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o: ../third_party/imgui/imgui_widgets.cpp
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o -c /home/ancn/Codes/IMUtest/third_party/imgui/imgui_widgets.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.o -c /root/Documents/IMUtest/third_party/imgui/imgui_widgets.cpp
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/imgui/imgui_widgets.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/imgui/imgui_widgets.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/imgui/imgui_widgets.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/imgui/imgui_widgets.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/imgui_widgets.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o: ../third_party/imgui/backends/imgui_impl_glfw.cpp
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o -c /home/ancn/Codes/IMUtest/third_party/imgui/backends/imgui_impl_glfw.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o -c /root/Documents/IMUtest/third_party/imgui/backends/imgui_impl_glfw.cpp
 
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/imgui/backends/imgui_impl_glfw.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/imgui/backends/imgui_impl_glfw.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/imgui/backends/imgui_impl_glfw.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/imgui/backends/imgui_impl_glfw.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o: ../third_party/imgui/backends/imgui_impl_opengl3.cpp
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/ancn/Codes/IMUtest/third_party/imgui/backends/imgui_impl_opengl3.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o -c /root/Documents/IMUtest/third_party/imgui/backends/imgui_impl_opengl3.cpp
 
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/imgui/backends/imgui_impl_opengl3.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/imgui/backends/imgui_impl_opengl3.cpp > CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/imgui/backends/imgui_impl_opengl3.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/imgui/backends/imgui_impl_opengl3.cpp -o CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o: ../third_party/implot/implot.cpp
 CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o -c /home/ancn/Codes/IMUtest/third_party/implot/implot.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o -c /root/Documents/IMUtest/third_party/implot/implot.cpp
 
 CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/implot/implot.cpp > CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/implot/implot.cpp > CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/implot/implot.cpp -o CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/implot/implot.cpp -o CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.s
 
 CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o: CMakeFiles/imu_tool.dir/flags.make
 CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o: ../third_party/implot/implot_items.cpp
 CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o: CMakeFiles/imu_tool.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o -c /home/ancn/Codes/IMUtest/third_party/implot/implot_items.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o -MF CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o.d -o CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o -c /root/Documents/IMUtest/third_party/implot/implot_items.cpp
 
 CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ancn/Codes/IMUtest/third_party/implot/implot_items.cpp > CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/Documents/IMUtest/third_party/implot/implot_items.cpp > CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.i
 
 CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ancn/Codes/IMUtest/third_party/implot/implot_items.cpp -o CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/Documents/IMUtest/third_party/implot/implot_items.cpp -o CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.s
 
 # Object files for target imu_tool
 imu_tool_OBJECTS = \
@@ -252,11 +252,11 @@ imu_tool: CMakeFiles/imu_tool.dir/third_party/imgui/backends/imgui_impl_opengl3.
 imu_tool: CMakeFiles/imu_tool.dir/third_party/implot/implot.cpp.o
 imu_tool: CMakeFiles/imu_tool.dir/third_party/implot/implot_items.cpp.o
 imu_tool: CMakeFiles/imu_tool.dir/build.make
-imu_tool: /usr/lib/x86_64-linux-gnu/libglfw.so.3.3
-imu_tool: /usr/lib/x86_64-linux-gnu/libGLX.so
-imu_tool: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+imu_tool: /usr/lib/aarch64-linux-gnu/libglfw.so.3.3
+imu_tool: /usr/lib/aarch64-linux-gnu/libGLX.so
+imu_tool: /usr/lib/aarch64-linux-gnu/libOpenGL.so
 imu_tool: CMakeFiles/imu_tool.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/ancn/Codes/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable imu_tool"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/root/Documents/IMUtest/build-dbg/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable imu_tool"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/imu_tool.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -268,6 +268,6 @@ CMakeFiles/imu_tool.dir/clean:
 .PHONY : CMakeFiles/imu_tool.dir/clean
 
 CMakeFiles/imu_tool.dir/depend:
-	cd /home/ancn/Codes/IMUtest/build-dbg && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ancn/Codes/IMUtest /home/ancn/Codes/IMUtest /home/ancn/Codes/IMUtest/build-dbg /home/ancn/Codes/IMUtest/build-dbg /home/ancn/Codes/IMUtest/build-dbg/CMakeFiles/imu_tool.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/Documents/IMUtest/build-dbg && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/Documents/IMUtest /root/Documents/IMUtest /root/Documents/IMUtest/build-dbg /root/Documents/IMUtest/build-dbg /root/Documents/IMUtest/build-dbg/CMakeFiles/imu_tool.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/imu_tool.dir/depend
 
